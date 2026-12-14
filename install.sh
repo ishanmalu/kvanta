@@ -17,7 +17,11 @@ if [ -z "$TEAM" ]; then
   exit 1
 fi
 
-DEVICE=$(xcrun devicectl list devices 2>/dev/null | awk '/physical/ && / (available|connected) / {for(i=1;i<=NF;i++) if ($i ~ /^[0-9A-F]{8}-[0-9A-F]{16}$/) print $i}' | head -1)
+# Prefer an iPad when an iPhone is plugged in too (DEVICE=<udid> to pick one yourself).
+LIST=$(xcrun devicectl list devices 2>/dev/null | awk '/physical/ && / (available|connected) /')
+pick() { awk '{for(i=1;i<=NF;i++) if ($i ~ /^[0-9A-F]{8}-[0-9A-F]{16}$/) print $i}' | head -1; }
+DEVICE=${DEVICE:-$(echo "$LIST" | grep -i ipad | pick)}
+[ -z "$DEVICE" ] && DEVICE=$(echo "$LIST" | pick)
 [ -z "$DEVICE" ] && { echo "Plug in the iPad, unlock it and tap Trust."; exit 1; }
 
 echo "Team $TEAM → device $DEVICE"
