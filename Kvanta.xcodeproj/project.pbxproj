@@ -1,0 +1,558 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03927C1BBE2DA5CA28D82B41 /* KvantaWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5671669CA72B958B19C30BFB /* KvantaWidgets.swift */; };
+		156AF4138DB040EDAF2CAE0F /* NotebookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AF3DA2CD3656CA4D6793682 /* NotebookView.swift */; };
+		15BC54B003A84885B8162728 /* Spell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CB00680ABED69B7D5F3D684 /* Spell.swift */; };
+		1798B38091CB61967BE3CB34 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97D2CB1C5ED0CCB2C82FC64F /* App.swift */; };
+		1E66A3C4CB04103E9DB85A74 /* Export.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAA1C0E5CE4315067A1FEB4A /* Export.swift */; };
+		32D2330CD9908765DB58A091 /* Audio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F28962CF37B55AF7546C0A4 /* Audio.swift */; };
+		32F564FECD2C3B00594CC18C /* Sync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ED99E93B2A75C2FA278F48C /* Sync.swift */; };
+		3BE058079BC9D55915B368C6 /* Templates.swift in Sources */ = {isa = PBXBuildFile; fileRef = A46AF7D4611A7D3FE1961FC7 /* Templates.swift */; };
+		4AFAE3F4E024DA3CD1D564E4 /* Ink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4771A2E424C287617AF91AE9 /* Ink.swift */; };
+		4F475F1BD567A8921E778BC9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5F15426A987E3C0262EBF3B6 /* Assets.xcassets */; };
+		50582201AF9A4F782FE955C4 /* MathEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A270008437E29180A51F8DF /* MathEngine.swift */; };
+		54174B352B23EA43445B3BBA /* Canvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A9FC8D7F5081915A1DDF8C2 /* Canvas.swift */; };
+		5B2D6874FF307EDE8598FF68 /* Handwriting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05770E423B57730C1A49CC72 /* Handwriting.swift */; };
+		5BE11A8E47059A0646D8E826 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 402F0E7E72DA45D4E46400F1 /* Models.swift */; };
+		60A0B5616D30EBD3009DF424 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044425535300AE3467B35A20 /* HomeView.swift */; };
+		6186C38CC9B55C4D08F07F85 /* Board.swift in Sources */ = {isa = PBXBuildFile; fileRef = 654BCCAAF41B8E9ABBADEE9C /* Board.swift */; };
+		81D68356F87705D7C472BE90 /* InkRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A61FA1F48A863F3629079086 /* InkRecognizer.swift */; };
+		82A82198E695E95AA2C26EC3 /* Study.swift in Sources */ = {isa = PBXBuildFile; fileRef = 211107A92BF8C19FEC91B84F /* Study.swift */; };
+		89B3D600F11E5613076BE94D /* KvantaWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 682A083B343A5491FCB288E1 /* KvantaWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		95A684042A066EBEAF686CC2 /* Shapes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A80F980FBED58EA7C5568F7 /* Shapes.swift */; };
+		96112749BF1A93F6A0418ECF /* PageTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C9FBEC1ADA0B8931D16E607 /* PageTools.swift */; };
+		9D802E8A6CC0DC6F8F525D21 /* Graph.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB2A61223C42551C9CA629E9 /* Graph.swift */; };
+		A404522B48A89EBC73F250FA /* Covers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B2DF3ADECEE99FEA2B0B088 /* Covers.swift */; };
+		A7AEF9AE815A4A7B3C84F9C4 /* Panels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 268B9ED12ABE077E36FB1799 /* Panels.swift */; };
+		AE8AC65821E4A8D240F3B898 /* FormulaPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1EB80C359E201A23890DB88 /* FormulaPanel.swift */; };
+		B5459F007B177AA4C2976B4E /* Live.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3D2E6F54F8DCF27E2DD3CA1 /* Live.swift */; };
+		BA4BC76F87CA03828D5F2C2E /* Calculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B2430E42616526B7BD3D8C8 /* Calculator.swift */; };
+		BEA0F989E154F0A6E8678304 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B11E82A04B2123C2C913D49 /* Store.swift */; };
+		BF33D0E847FB2F8984092833 /* MathTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E10EE55396FA6929F752404 /* MathTools.swift */; };
+		CBDBA2702D062EDA27D2322D /* Backup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A281F444C9D63ECF87CF481 /* Backup.swift */; };
+		D40F2F791F9ED3B20B270878 /* PageSorter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D968831C42E7EF11C50966B2 /* PageSorter.swift */; };
+		E5DBEADF8CFADFE7CE27D263 /* AI.swift in Sources */ = {isa = PBXBuildFile; fileRef = D24AF5C5852F0D9FE50B98C0 /* AI.swift */; };
+		E6C1E27C1934228634E6E24C /* ImageSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = C98FD974A476824A80642CF7 /* ImageSearch.swift */; };
+		FDD4AF7E5B9221F0E73D0035 /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C9181F4CA5663153127A4A9 /* Library.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7DA80B1E5348F98343257EED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CDCA8EB99E9E35AE55A2B16A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6BC5A9D37D012F9FB2ABBF94;
+			remoteInfo = KvantaWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6712791FF7DFBDFC95D47B44 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				89B3D600F11E5613076BE94D /* KvantaWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		044425535300AE3467B35A20 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		05770E423B57730C1A49CC72 /* Handwriting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Handwriting.swift; sourceTree = "<group>"; };
+		0E10EE55396FA6929F752404 /* MathTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MathTools.swift; sourceTree = "<group>"; };
+		1C9F17AE245292EDF130DA29 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		211107A92BF8C19FEC91B84F /* Study.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Study.swift; sourceTree = "<group>"; };
+		268B9ED12ABE077E36FB1799 /* Panels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Panels.swift; sourceTree = "<group>"; };
+		2738CC0506F488643D3A29E9 /* Kvanta.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Kvanta.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A281F444C9D63ECF87CF481 /* Backup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Backup.swift; sourceTree = "<group>"; };
+		2A80F980FBED58EA7C5568F7 /* Shapes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shapes.swift; sourceTree = "<group>"; };
+		2C9181F4CA5663153127A4A9 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		3A270008437E29180A51F8DF /* MathEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MathEngine.swift; sourceTree = "<group>"; };
+		3B2DF3ADECEE99FEA2B0B088 /* Covers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Covers.swift; sourceTree = "<group>"; };
+		402F0E7E72DA45D4E46400F1 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		4771A2E424C287617AF91AE9 /* Ink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ink.swift; sourceTree = "<group>"; };
+		5671669CA72B958B19C30BFB /* KvantaWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KvantaWidgets.swift; sourceTree = "<group>"; };
+		5AF3DA2CD3656CA4D6793682 /* NotebookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookView.swift; sourceTree = "<group>"; };
+		5C9FBEC1ADA0B8931D16E607 /* PageTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageTools.swift; sourceTree = "<group>"; };
+		5F15426A987E3C0262EBF3B6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		654BCCAAF41B8E9ABBADEE9C /* Board.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Board.swift; sourceTree = "<group>"; };
+		682A083B343A5491FCB288E1 /* KvantaWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = KvantaWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A9FC8D7F5081915A1DDF8C2 /* Canvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Canvas.swift; sourceTree = "<group>"; };
+		7ED99E93B2A75C2FA278F48C /* Sync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sync.swift; sourceTree = "<group>"; };
+		8CB00680ABED69B7D5F3D684 /* Spell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spell.swift; sourceTree = "<group>"; };
+		8F28962CF37B55AF7546C0A4 /* Audio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audio.swift; sourceTree = "<group>"; };
+		961E016E0E8587690F4F2013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		97D2CB1C5ED0CCB2C82FC64F /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		9B11E82A04B2123C2C913D49 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		9B2430E42616526B7BD3D8C8 /* Calculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calculator.swift; sourceTree = "<group>"; };
+		A1EB80C359E201A23890DB88 /* FormulaPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormulaPanel.swift; sourceTree = "<group>"; };
+		A46AF7D4611A7D3FE1961FC7 /* Templates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Templates.swift; sourceTree = "<group>"; };
+		A61FA1F48A863F3629079086 /* InkRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkRecognizer.swift; sourceTree = "<group>"; };
+		C98FD974A476824A80642CF7 /* ImageSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageSearch.swift; sourceTree = "<group>"; };
+		D24AF5C5852F0D9FE50B98C0 /* AI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AI.swift; sourceTree = "<group>"; };
+		D3D2E6F54F8DCF27E2DD3CA1 /* Live.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Live.swift; sourceTree = "<group>"; };
+		D968831C42E7EF11C50966B2 /* PageSorter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageSorter.swift; sourceTree = "<group>"; };
+		EB2A61223C42551C9CA629E9 /* Graph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Graph.swift; sourceTree = "<group>"; };
+		FAA1C0E5CE4315067A1FEB4A /* Export.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Export.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0D688D8C621378DEA5F1311D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2738CC0506F488643D3A29E9 /* Kvanta.app */,
+				682A083B343A5491FCB288E1 /* KvantaWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4BCCE01697AE93BA600A4EB7 /* Kvanta */ = {
+			isa = PBXGroup;
+			children = (
+				D24AF5C5852F0D9FE50B98C0 /* AI.swift */,
+				97D2CB1C5ED0CCB2C82FC64F /* App.swift */,
+				5F15426A987E3C0262EBF3B6 /* Assets.xcassets */,
+				8F28962CF37B55AF7546C0A4 /* Audio.swift */,
+				2A281F444C9D63ECF87CF481 /* Backup.swift */,
+				654BCCAAF41B8E9ABBADEE9C /* Board.swift */,
+				9B2430E42616526B7BD3D8C8 /* Calculator.swift */,
+				7A9FC8D7F5081915A1DDF8C2 /* Canvas.swift */,
+				3B2DF3ADECEE99FEA2B0B088 /* Covers.swift */,
+				FAA1C0E5CE4315067A1FEB4A /* Export.swift */,
+				A1EB80C359E201A23890DB88 /* FormulaPanel.swift */,
+				EB2A61223C42551C9CA629E9 /* Graph.swift */,
+				05770E423B57730C1A49CC72 /* Handwriting.swift */,
+				044425535300AE3467B35A20 /* HomeView.swift */,
+				C98FD974A476824A80642CF7 /* ImageSearch.swift */,
+				961E016E0E8587690F4F2013 /* Info.plist */,
+				4771A2E424C287617AF91AE9 /* Ink.swift */,
+				A61FA1F48A863F3629079086 /* InkRecognizer.swift */,
+				2C9181F4CA5663153127A4A9 /* Library.swift */,
+				D3D2E6F54F8DCF27E2DD3CA1 /* Live.swift */,
+				3A270008437E29180A51F8DF /* MathEngine.swift */,
+				0E10EE55396FA6929F752404 /* MathTools.swift */,
+				402F0E7E72DA45D4E46400F1 /* Models.swift */,
+				5AF3DA2CD3656CA4D6793682 /* NotebookView.swift */,
+				D968831C42E7EF11C50966B2 /* PageSorter.swift */,
+				5C9FBEC1ADA0B8931D16E607 /* PageTools.swift */,
+				268B9ED12ABE077E36FB1799 /* Panels.swift */,
+				2A80F980FBED58EA7C5568F7 /* Shapes.swift */,
+				8CB00680ABED69B7D5F3D684 /* Spell.swift */,
+				9B11E82A04B2123C2C913D49 /* Store.swift */,
+				211107A92BF8C19FEC91B84F /* Study.swift */,
+				7ED99E93B2A75C2FA278F48C /* Sync.swift */,
+				A46AF7D4611A7D3FE1961FC7 /* Templates.swift */,
+			);
+			path = Kvanta;
+			sourceTree = "<group>";
+		};
+		7B43DA7162CF5CEE90199746 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				1C9F17AE245292EDF130DA29 /* Info.plist */,
+				5671669CA72B958B19C30BFB /* KvantaWidgets.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		D89CE826166587CC93F9316A = {
+			isa = PBXGroup;
+			children = (
+				4BCCE01697AE93BA600A4EB7 /* Kvanta */,
+				7B43DA7162CF5CEE90199746 /* Widgets */,
+				0D688D8C621378DEA5F1311D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E1617986A8142F4CC3F8CBE /* Kvanta */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6B1C83A4F221AE926755657 /* Build configuration list for PBXNativeTarget "Kvanta" */;
+			buildPhases = (
+				96FE7F302B74D039ECCD06DE /* Sources */,
+				7F1A108EDCE04D16FB44A4B7 /* Resources */,
+				6712791FF7DFBDFC95D47B44 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5B2C6A3D024FC75023929174 /* PBXTargetDependency */,
+			);
+			name = Kvanta;
+			packageProductDependencies = (
+			);
+			productName = Kvanta;
+			productReference = 2738CC0506F488643D3A29E9 /* Kvanta.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6BC5A9D37D012F9FB2ABBF94 /* KvantaWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A38567C3F6542135EC9466CF /* Build configuration list for PBXNativeTarget "KvantaWidgets" */;
+			buildPhases = (
+				D2064134C8BE4141B00F903C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KvantaWidgets;
+			packageProductDependencies = (
+			);
+			productName = KvantaWidgets;
+			productReference = 682A083B343A5491FCB288E1 /* KvantaWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CDCA8EB99E9E35AE55A2B16A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0E1617986A8142F4CC3F8CBE = {
+						ProvisioningStyle = Automatic;
+					};
+					6BC5A9D37D012F9FB2ABBF94 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A8F6D4EF360F71F2400A89C3 /* Build configuration list for PBXProject "Kvanta" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D89CE826166587CC93F9316A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0D688D8C621378DEA5F1311D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E1617986A8142F4CC3F8CBE /* Kvanta */,
+				6BC5A9D37D012F9FB2ABBF94 /* KvantaWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7F1A108EDCE04D16FB44A4B7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F475F1BD567A8921E778BC9 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		96FE7F302B74D039ECCD06DE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5DBEADF8CFADFE7CE27D263 /* AI.swift in Sources */,
+				1798B38091CB61967BE3CB34 /* App.swift in Sources */,
+				32D2330CD9908765DB58A091 /* Audio.swift in Sources */,
+				CBDBA2702D062EDA27D2322D /* Backup.swift in Sources */,
+				6186C38CC9B55C4D08F07F85 /* Board.swift in Sources */,
+				BA4BC76F87CA03828D5F2C2E /* Calculator.swift in Sources */,
+				54174B352B23EA43445B3BBA /* Canvas.swift in Sources */,
+				A404522B48A89EBC73F250FA /* Covers.swift in Sources */,
+				1E66A3C4CB04103E9DB85A74 /* Export.swift in Sources */,
+				AE8AC65821E4A8D240F3B898 /* FormulaPanel.swift in Sources */,
+				9D802E8A6CC0DC6F8F525D21 /* Graph.swift in Sources */,
+				5B2D6874FF307EDE8598FF68 /* Handwriting.swift in Sources */,
+				60A0B5616D30EBD3009DF424 /* HomeView.swift in Sources */,
+				E6C1E27C1934228634E6E24C /* ImageSearch.swift in Sources */,
+				4AFAE3F4E024DA3CD1D564E4 /* Ink.swift in Sources */,
+				81D68356F87705D7C472BE90 /* InkRecognizer.swift in Sources */,
+				FDD4AF7E5B9221F0E73D0035 /* Library.swift in Sources */,
+				B5459F007B177AA4C2976B4E /* Live.swift in Sources */,
+				50582201AF9A4F782FE955C4 /* MathEngine.swift in Sources */,
+				BF33D0E847FB2F8984092833 /* MathTools.swift in Sources */,
+				5BE11A8E47059A0646D8E826 /* Models.swift in Sources */,
+				156AF4138DB040EDAF2CAE0F /* NotebookView.swift in Sources */,
+				D40F2F791F9ED3B20B270878 /* PageSorter.swift in Sources */,
+				96112749BF1A93F6A0418ECF /* PageTools.swift in Sources */,
+				A7AEF9AE815A4A7B3C84F9C4 /* Panels.swift in Sources */,
+				95A684042A066EBEAF686CC2 /* Shapes.swift in Sources */,
+				15BC54B003A84885B8162728 /* Spell.swift in Sources */,
+				BEA0F989E154F0A6E8678304 /* Store.swift in Sources */,
+				82A82198E695E95AA2C26EC3 /* Study.swift in Sources */,
+				32F564FECD2C3B00594CC18C /* Sync.swift in Sources */,
+				3BE058079BC9D55915B368C6 /* Templates.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D2064134C8BE4141B00F903C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				03927C1BBE2DA5CA28D82B41 /* KvantaWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5B2C6A3D024FC75023929174 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6BC5A9D37D012F9FB2ABBF94 /* KvantaWidgets */;
+			targetProxy = 7DA80B1E5348F98343257EED /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		01C44398B08A976D2F9C3C65 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 26;
+				INFOPLIST_FILE = Kvanta/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ishanmalu.kvanta;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		0EC0683D97FFBCD79DAC821F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		31C587DDEED1A766399CB7D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 26;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ishanmalu.kvanta.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		488A6D36504345E266EFA5CB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 26;
+				INFOPLIST_FILE = Kvanta/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ishanmalu.kvanta;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C9F4058BFEA5FB0B8CD1ABB2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 26;
+				INFOPLIST_FILE = Widgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.ishanmalu.kvanta.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D3667CCB1C921FA5DC961C32 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A38567C3F6542135EC9466CF /* Build configuration list for PBXNativeTarget "KvantaWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9F4058BFEA5FB0B8CD1ABB2 /* Debug */,
+				31C587DDEED1A766399CB7D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A8F6D4EF360F71F2400A89C3 /* Build configuration list for PBXProject "Kvanta" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D3667CCB1C921FA5DC961C32 /* Debug */,
+				0EC0683D97FFBCD79DAC821F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F6B1C83A4F221AE926755657 /* Build configuration list for PBXNativeTarget "Kvanta" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				488A6D36504345E266EFA5CB /* Debug */,
+				01C44398B08A976D2F9C3C65 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CDCA8EB99E9E35AE55A2B16A /* Project object */;
+}

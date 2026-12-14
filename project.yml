@@ -1,0 +1,68 @@
+name: Kvanta
+options:
+  bundleIdPrefix: dev.ishanmalu
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  Kvanta:
+    type: application
+    platform: iOS
+    sources: [Kvanta]
+    info:
+      path: Kvanta/Info.plist
+      properties:
+        CFBundleDisplayName: Kvanta
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen:
+          UIImageName: LaunchLogo
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        UIFileSharingEnabled: true
+        NSLocalNetworkUsageDescription: Show your writing live in a browser on your Wi-Fi.
+        NSCameraUsageDescription: Take photos to add to your notes.
+        NSPhotoLibraryUsageDescription: Add photos to your notes.
+        NSMicrophoneUsageDescription: Record lectures that replay in sync with your writing.
+        NSFaceIDUsageDescription: Open notebooks you've locked.
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+        CFBundleURLTypes:
+          - CFBundleURLName: dev.ishanmalu.kvanta
+            CFBundleURLSchemes: [kvanta]
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        LSSupportsOpeningDocumentsInPlace: false
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+    dependencies:
+      - target: KvantaWidgets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.ishanmalu.kvanta
+        MARKETING_VERSION: "0.15.0"
+        CURRENT_PROJECT_VERSION: 26
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+  KvantaWidgets:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [Widgets]
+    info:
+      path: Widgets/Info.plist
+      properties:
+        CFBundleDisplayName: Kvanta
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.ishanmalu.kvanta.widgets
+        MARKETING_VERSION: "0.15.0"
+        CURRENT_PROJECT_VERSION: 26
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        SKIP_INSTALL: YES
